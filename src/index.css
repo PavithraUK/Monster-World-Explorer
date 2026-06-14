@@ -1,0 +1,11 @@
+.light {
+  background: white;
+  color: black;
+  min-height: 100vh;
+}
+
+.dark {
+  background: #1a1a1a;
+  color: white;
+  min-height: 100vh;
+}
